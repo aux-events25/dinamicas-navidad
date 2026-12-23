@@ -614,6 +614,13 @@ body.en-admin #portal,body.en-admin #esferas{display:none}
 .ts-av{display:grid;grid-template-columns:120px 1fr auto;gap:10px;align-items:center;background:#fff;border:2px solid #efe3d6;border-radius:12px;padding:8px 12px;font:800 14px Nunito,sans-serif}
 .ts-barra{height:12px;border-radius:999px;background:#f1e6d8;overflow:hidden}.ts-barra i{display:block;height:100%;background:linear-gradient(90deg,#f2c14e,#1f7a4d)}
 .peligro-mini{color:#7a0a1c}
+.firma-edgar{text-decoration:none;width:fit-content;display:flex;align-items:center;gap:7px;margin:-12px 0 34px 6px;font:italic 700 15px/1 Nunito,system-ui,sans-serif;letter-spacing:.06em;color:rgba(255,255,255,.72);text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.firma-pie{display:flex;align-items:center;justify-content:center;gap:7px;text-align:center;margin:4px 0 26px;font:700 14px Nunito,system-ui,sans-serif;letter-spacing:.08em;color:rgba(255,255,255,.6)}
+.firma-edgar .ig,.firma-pie .ig{width:19px;height:19px;flex:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+@media (max-width:760px){.firma-edgar{justify-content:center;margin-left:auto;margin-right:auto}}
+.firma-pie a{display:inline-flex;align-items:center;gap:7px;color:inherit;text-decoration:none}
+.firma-edgar:hover span,.firma-pie a:hover span{text-decoration:underline}
+.firma-pie b{color:#ffd66b;font-weight:900}
 </style>
 </head>
 <body>
@@ -752,6 +759,7 @@ body.en-admin #portal,body.en-admin #esferas{display:none}
   </svg>
     <div>
       <span class="evento-pill" id="eventoPill">🎄 Navidad 2026</span>
+      <a class="firma-edgar" href="https://www.instagram.com/aux_events25/" target="_blank" rel="noopener" aria-label="Instagram @AUX_Events25"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igG" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect x="1" y="1" width="22" height="22" rx="6.5" fill="url(#igG)"/><rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="16.9" cy="7.1" r="1.15" fill="#fff"/></svg><span>By @AUX_Events25</span></a>
       <h1 class="titulo-juego" aria-label="Dinámicas navideñas">
         <span class="linea"><span class="a">D<svg viewBox="0 0 60 40" aria-hidden="true"><path d="M6 32 Q22 0 52 14 L42 32Z" fill="#c8102e"/><rect x="2" y="28" width="46" height="10" rx="5" fill="#fff"/><circle cx="53" cy="15" r="6" fill="#fff"/></svg></span>inámicas</span>
         <span class="linea">navideñas</span>
@@ -773,6 +781,7 @@ body.en-admin #portal,body.en-admin #esferas{display:none}
   </section>
 
   <p class="pie-portal">🎄 ¡Feliz Navidad y próspero Año Nuevo! 🎁</p>
+  <p class="firma-pie"><a href="https://www.instagram.com/aux_events25/" target="_blank" rel="noopener" aria-label="Instagram @AUX_Events25"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igG2" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect x="1" y="1" width="22" height="22" rx="6.5" fill="url(#igG2)"/><rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="16.9" cy="7.1" r="1.15" fill="#fff"/></svg><span>By <b>@AUX_Events25</b></span></a></p>
 </main>
 <div class="reproductor" id="reproductor" hidden></div>
 <script>
