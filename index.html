@@ -623,6 +623,21 @@ body.en-admin #portal,body.en-admin #esferas{display:none}
 .firma-edgar:hover span,.firma-pie a:hover span{text-decoration:underline}
 .firma-pie b{color:#ffd66b;font-weight:900}
 
+/* ===== Banda de anuncios AUX Events ===== */
+.banda-ig{position:fixed;left:0;right:0;bottom:0;z-index:102;height:38px;display:flex;align-items:center;overflow:hidden;text-decoration:none;
+ background:rgba(255,255,255,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-top:1px solid rgba(0,0,0,.12);box-shadow:0 -4px 14px rgba(0,0,0,.2);padding-bottom:env(safe-area-inset-bottom)}
+.banda-ig .bc{display:flex;width:max-content;animation:bandaMov 38s linear infinite}
+.banda-ig:hover .bc{animation-play-state:paused}
+.banda-ig .bg{display:flex;align-items:center;flex:none}
+.banda-ig .bt{display:inline-flex;align-items:center;gap:8px;color:#111;font:800 16px Nunito,sans-serif;white-space:nowrap;padding:0 18px}
+.banda-ig .bt b{color:#000;font-weight:900}
+.banda-ig .bs{color:#111;font-size:14px}
+.banda-ig .bi{width:20px;height:20px;flex:none}
+@keyframes bandaMov{to{transform:translateX(-50%)}}
+body{padding-bottom:44px}
+.reproductor{bottom:38px}
+@media (prefers-reduced-motion:reduce){.banda-ig .bc{animation-duration:90s}}
+
 /* ===== Portada AUX Events ===== */
 #portada{position:fixed;inset:0;z-index:9999;overflow-y:auto;background:linear-gradient(160deg,#c8102e,#7a0618);color:#fff;
  display:flex;align-items:center;justify-content:center;text-align:center;padding:24px 14px;transition:opacity .5s,transform .5s}
@@ -822,6 +837,7 @@ document.getElementById('pEntrar').onclick=function(){p.classList.add('fuera');d
   <p class="firma-pie"><a href="https://www.instagram.com/aux_events25/" target="_blank" rel="noopener" aria-label="Instagram @AUX_Events25"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igG2" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect x="1" y="1" width="22" height="22" rx="6.5" fill="url(#igG2)"/><rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="16.9" cy="7.1" r="1.15" fill="#fff"/></svg><span>By <b>@AUX_Events25</b></span></a></p>
 </main>
 <div class="reproductor" id="reproductor" hidden></div>
+<a class="banda-ig" id="bandaIG" href="https://www.instagram.com/aux_events25/" target="_blank" rel="noopener" aria-label="Síguenos en Instagram @AUX_Events25"><div class="bc"><div class="bg"><span class="bt">📸 Síguenos en IG <b>@AUX_Events25</b></span><span class="bs">✨</span><span class="bt">🎄 Apps y dinámicas para tus eventos</span><span class="bs">✨</span><span class="bt">📲 <b>@AUX_Events25</b></span><span class="bs">✨</span><span class="bt">🎉 Diversión para tu posada</span><span class="bs">✨</span><span class="bt">📸 Síguenos en IG <b>@AUX_Events25</b></span><span class="bs">✨</span><span class="bt">🎄 Apps y dinámicas para tus eventos</span><span class="bs">✨</span><span class="bt">📲 <b>@AUX_Events25</b></span><span class="bs">✨</span><span class="bt">🎉 Diversión para tu posada</span><span class="bs">✨</span><span class="bt">📸 Síguenos en IG <b>@AUX_Events25</b></span><span class="bs">✨</span><span class="bt">🎄 Apps y dinámicas para tus eventos</span><span class="bs">✨</span><span class="bt">📲 <b>@AUX_Events25</b></span><span class="bs">✨</span><span class="bt">🎉 Diversión para tu posada</span><span class="bs">✨</span></div><div class="bg"><span class="bt">📸 Síguenos en IG <b>@AUX_Events25</b></span><span class="bs">✨</span><span class="bt">🎄 Apps y dinámicas para tus eventos</span><span class="bs">✨</span><span class="bt">📲 <b>@AUX_Events25</b></span><span class="bs">✨</span><span class="bt">🎉 Diversión para tu posada</span><span class="bs">✨</span><span class="bt">📸 Síguenos en IG <b>@AUX_Events25</b></span><span class="bs">✨</span><span class="bt">🎄 Apps y dinámicas para tus eventos</span><span class="bs">✨</span><span class="bt">📲 <b>@AUX_Events25</b></span><span class="bs">✨</span><span class="bt">🎉 Diversión para tu posada</span><span class="bs">✨</span><span class="bt">📸 Síguenos en IG <b>@AUX_Events25</b></span><span class="bs">✨</span><span class="bt">🎄 Apps y dinámicas para tus eventos</span><span class="bs">✨</span><span class="bt">📲 <b>@AUX_Events25</b></span><span class="bs">✨</span><span class="bt">🎉 Diversión para tu posada</span><span class="bs">✨</span></div></div></a>
 <script>
 window.__portalConfig = { evento: "Navidad 2026", hashtag: "", link: location.href.split("#")[0], marca: "Navidad 2026" };
 </script>
