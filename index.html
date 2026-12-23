@@ -625,13 +625,14 @@ body.en-admin #portal,body.en-admin #esferas{display:none}
 
 /* ===== Banda de anuncios AUX Events ===== */
 .banda-ig{position:fixed;left:0;right:0;bottom:0;z-index:102;height:38px;display:flex;align-items:center;overflow:hidden;text-decoration:none;
- background:rgba(255,255,255,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-top:1px solid rgba(0,0,0,.12);box-shadow:0 -4px 14px rgba(0,0,0,.2);padding-bottom:env(safe-area-inset-bottom)}
+ background:rgba(255,255,255,.18);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);border-top:1px solid rgba(255,255,255,.15);box-shadow:none;padding-bottom:env(safe-area-inset-bottom)}
 .banda-ig .bc{display:flex;width:max-content;animation:bandaMov 38s linear infinite}
 .banda-ig:hover .bc{animation-play-state:paused}
 .banda-ig .bg{display:flex;align-items:center;flex:none}
-.banda-ig .bt{display:inline-flex;align-items:center;gap:8px;color:#111;font:800 16px Nunito,sans-serif;white-space:nowrap;padding:0 18px}
-.banda-ig .bt b{color:#000;font-weight:900}
-.banda-ig .bs{color:#111;font-size:14px}
+.banda-ig .bt{display:inline-flex;align-items:center;gap:8px;color:rgba(0,0,0,.6);font:800 15px Nunito,sans-serif;white-space:nowrap;padding:0 18px}
+.banda-ig .bt b{color:rgba(0,0,0,.72);font-weight:900}
+.banda-ig .bs{color:rgba(0,0,0,.4);font-size:14px}
+.banda-ig .bt{filter:saturate(.75)}
 .banda-ig .bi{width:20px;height:20px;flex:none}
 @keyframes bandaMov{to{transform:translateX(-50%)}}
 body{padding-bottom:44px}
